@@ -9,14 +9,12 @@
 * Document APIs: Use Swagger for endpoint documentation.
 
 # Error Handling
-* Try-Catch for Exceptions: Handle exceptions in critical areas.
-* Meaningful Error Messages: Informative yet secure.
+* Meaningful Error Messages: Informative yet secure, use Microsoft.Aspnet.Result for errors.
 * Avoid Sensitive Data in Errors: Don’t expose internal details.
 
 # Coding Practices
 * DRY Principle: Reuse code to avoid redundancy.
 * Use Dependency Injection: Keep code modular and testable.
-* Avoid Magic Numbers: Use named constants or enums.
 
 # Data & Security
 * Validate Input: Always validate user inputs.
