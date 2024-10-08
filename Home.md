@@ -6,4 +6,6 @@ This wiki is going to help you understand how the code functions, and what guide
 
 [How is the repository set up?](https://github.com/aau-giraf/weekplanner-api/wiki/How-is-the-repository-set-up%3F)
 
+[Guidelines](https://github.com/aau-giraf/weekplanner-api/wiki/Guidelines)
+
 
