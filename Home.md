@@ -4,7 +4,15 @@ Welcome to the weekplanner-api wiki!
 
 This wiki is going to help you understand how the code functions, and what guidelines to follow when coding in the repository.
 
+Along with the layout information and guidelines, a few extra pages have been created in order to help onboard quickly. The main purpose of extra guides are to quickly convey why and how something is done which may not immediately be obvious just by reading the ASP documentation.
+
+*(Some additional notes have been included to highlight weird behaviour which caused bugs, and how they were dealt with)*
+
 [Guidelines](https://github.com/aau-giraf/weekplanner-api/wiki/Guidelines)
 
 [How is the repository set up?](https://github.com/aau-giraf/weekplanner-api/wiki/How-is-the-repository-set-up%3F)
+
+[How auth works](https://github.com/aau-giraf/weekplanner-api/wiki/Authentication)
+
+[Swagger and its use](https://github.com/aau-giraf/weekplanner-api/wiki/Swagger-and-SwaggerUI)
 
