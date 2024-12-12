@@ -27,6 +27,9 @@ With Minimal API in .NET (often used in ASP.NET Core), the structure can indeed 
 * Purpose: DTOs define the data structure that is sent and received by the API. They can simplify and optimize the data exchanged between the client and the server.
 * Role: DTOs act as intermediaries between your models and the client. For example, you might have UserDto for transferring user data to the client and CreateUserDto for data received in a user creation request. This helps decouple your models from the API contract and provides a layer of validation.
 
+### Note
+In some instances, depending on the payload a DTO cannot be mapped properly to an entity. In the post endpoint of pictograms for example, the `IFormFile` prevents direct mapping and thus must be mapped manually later in the endpoint.
+
 # Extensions
 * Purpose: This folder may contain extension methods for configuring services, middleware, or other application components.
 * Role: Instead of configuring everything directly in Program.cs, you can create reusable configuration methods here. For instance, ConfigureSwagger or ConfigureDatabase methods could be used to set up Swagger or database services cleanly.
