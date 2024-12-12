@@ -1,4 +1,3 @@
-# Authentication
 Below is a guide on the steps required to create a new authorization policy and apply it to an endpoint
 ## Creating a new policy
 Creating a new authorization policy for use with endpoints is done by creating a new cs file in `GirafAPI/Authorization`, below is the `OwnDataRequirement` file:
