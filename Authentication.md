@@ -59,9 +59,11 @@ public class OwnDataAuthorizationHandler : AuthorizationHandler<OwnDataRequireme
 ```
 In this example the userId claim is used from the context to fetch the user from the userManager. The fetched user's id is then checked against the userId route value in order to see if the user is accessing their own information. In other policies, it  may be the `OrgMember` or `OrgAdmin` claims which are checked against an `orgId` route value.
 
-### Notes
+### Important notes regarding authentication
 - Ensure the function is async if reading from the database
 - Avoid accessing the request body, thus requiring buffering and adding performance overhead
+  - `orgId` and `userId` are put into the request route instead of the body for this reason
+
 
 ## Adding the policy
 In order to make the policy available to be applied to endpoints and groups, it must be configured in the services. This is done in the `GirafAPI/Extensions/ServiceExtensions.cs` file as can be seen below:
